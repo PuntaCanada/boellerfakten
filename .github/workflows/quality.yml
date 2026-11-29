@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --check app.js && node test.mjs && node build.mjs && node build-test.mjs
+      - run: node --check app.js && node news-test.mjs && node test.mjs && node build.mjs && node build-test.mjs
   monitor:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
