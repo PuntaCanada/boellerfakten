@@ -1,5 +1,5 @@
 import fs from 'node:fs';import crypto from 'node:crypto';
-const feeds=[['UBA','https://www.umweltbundesamt.de/rss.xml'],['BAM','https://www.bam.de/Navigation/DE/Aktuelles/Pressemitteilungen/pressemitteilungen.html'],['DOG','https://dog.org/feed/']];
+const feeds=[['UBA','https://www.umweltbundesamt.de/presse'],['BAM','https://bam.de/aktuelles/presse-news'],['DOG','https://dog.org/feed/']];
 const file='news.json';let old={items:[]};try{old=JSON.parse(fs.readFileSync(file,'utf8'))}catch{}
 const items=new Map(old.items.map(x=>[x.url,x]));const statuses=[];
 const decode=s=>s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,'$1').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&#39;/g,"'").replace(/<[^>]+>/g,'').trim();
