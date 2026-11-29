@@ -58,7 +58,7 @@ jobs:
           name: mobile-screenshots
           path: screenshots/
           if-no-files-found: error
-          retention-days: 7
+          retention-days: 3
   news:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
