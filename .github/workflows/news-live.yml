@@ -1,0 +1,29 @@
+name: Live news verification
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/news-live.yml'
+      - 'news.mjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  live-news:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node news.mjs
+      - name: Verify actual source responses
+        if: always()
+        run: |
+          node --input-type=module -e 'import fs from "node:fs"; const d=JSON.parse(fs.readFileSync("news.json")); console.log(JSON.stringify(d,null,2)); if(!d.checkedAt || !d.statuses.some(s=>s.status==="ok")) process.exit(1);'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-news-report
+          path: news.json
+          retention-days: 7
