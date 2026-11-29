@@ -1,0 +1,37 @@
+name: Quality and source monitoring
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * *'
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check app.js && node test.mjs
+  monitor:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/cache/restore@v4
+        with:
+          path: monitor-state.json
+          key: sources-${{ github.run_id }}
+          restore-keys: sources-
+      - run: node monitor.mjs
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: monitor-state.json
+          key: sources-${{ github.run_id }}
