@@ -1,0 +1,14 @@
+{
+  "slug": "boellerfakten",
+  "name": "BöllerFakten",
+  "headline": "Argumente statt\nKnallerei.",
+  "subtitle": "Menschen · Tiere · Umwelt",
+  "bg": "#132c26",
+  "accent": "#a5e4bd",
+  "mark": "BF",
+  "public": ".",
+  "image": "social-card-v3.png",
+  "pages": [
+    "index.html"
+  ]
+}
