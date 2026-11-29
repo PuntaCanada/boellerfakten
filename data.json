@@ -10,7 +10,7 @@
     ],
     "hund": [
       "Riemer 2019 – Befragungsstudie",
-      "https://doi.org/10.1371/journal.pone.0218150"
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0218150"
     ],
     "video": [
       "Riemer 2020 – Videoanalyse",
@@ -22,7 +22,7 @@
     ],
     "stadt": [
       "Radarstudie Birmingham 2023",
-      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10372142/"
+      "https://pubmed.ncbi.nlm.nih.gov/37495643/"
     ],
     "recht": [
       "§ 23 1. SprengV",
@@ -42,472 +42,636 @@
       "category": "Luft und Umwelt",
       "source": "uba",
       "title": "Feinstaubemissionen",
-      "body": "Feuerwerk setzt Partikel frei, die durch Verzicht vermieden werden können."
+      "body": "Feuerwerk setzt Partikel frei, die durch Verzicht vermieden werden können.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Luft und Umwelt",
       "source": "uba",
       "title": "Kurzzeitspitzen",
-      "body": "Die zeitliche Konzentration der Emissionen kann besonders hohe lokale Belastungen erzeugen."
+      "body": "Die zeitliche Konzentration der Emissionen kann besonders hohe lokale Belastungen erzeugen.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Luft und Umwelt",
       "source": "uba",
       "title": "Feine Partikel",
-      "body": "Auch PM2,5 gehört zu den Emissionen; eine reine Betrachtung sichtbaren Rauchs greift zu kurz."
+      "body": "Auch PM2,5 gehört zu den Emissionen; eine reine Betrachtung sichtbaren Rauchs greift zu kurz.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Luft und Umwelt",
       "source": "uba",
       "title": "Wetterabhängigkeit",
-      "body": "Bei ungünstigem Luftaustausch kann die Belastung länger anhalten."
+      "body": "Bei ungünstigem Luftaustausch kann die Belastung länger anhalten.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Luft und Umwelt",
       "source": "uba",
       "title": "Gemeinsame Atemluft",
-      "body": "Auch Menschen ohne eigenes Feuerwerk können den Emissionen ausgesetzt sein."
+      "body": "Auch Menschen ohne eigenes Feuerwerk können den Emissionen ausgesetzt sein.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Luft und Umwelt",
       "source": "uba",
       "title": "Vorsorge",
-      "body": "Die genaue akute Zusatzwirkung ist schwieriger zu quantifizieren als langfristige Feinstaubwirkungen; Emissionsvermeidung bleibt sinnvoll."
+      "body": "Die genaue akute Zusatzwirkung ist schwieriger zu quantifizieren als langfristige Feinstaubwirkungen; Emissionsvermeidung bleibt sinnvoll.",
+      "evidenceType": "Ableitung / Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Umwelt und Sicherheit",
       "source": "umwelt",
       "title": "Abfall",
-      "body": "Abgebrannte Feuerwerkskörper und Verpackungen hinterlassen Abfälle."
+      "body": "Abgebrannte Feuerwerkskörper und Verpackungen hinterlassen Abfälle.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Umwelt und Sicherheit",
       "source": "umwelt",
       "title": "Reinigung",
-      "body": "Zurückgelassene Reste müssen von anderen eingesammelt werden; die konkreten Kosten variieren."
+      "body": "Zurückgelassene Reste müssen von anderen eingesammelt werden; die konkreten Kosten variieren.",
+      "evidenceType": "Ableitung / Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Umwelt und Sicherheit",
       "source": "umwelt",
       "title": "Rückstände",
-      "body": "Pyrotechnische Rückstände gelangen in die Umgebung; Mengen und Zusammensetzung unterscheiden sich je Produkt."
+      "body": "Pyrotechnische Rückstände gelangen in die Umgebung; Mengen und Zusammensetzung unterscheiden sich je Produkt.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Umwelt und Sicherheit",
       "source": "umwelt",
       "title": "Brandgefahr",
-      "body": "Funken und heiße Bestandteile können brennbare Materialien entzünden."
+      "body": "Funken und heiße Bestandteile können brennbare Materialien entzünden.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Umwelt und Sicherheit",
       "source": "umwelt",
       "title": "Gehör",
-      "body": "Impulslärm kann das Gehör schädigen, insbesondere in geringer Entfernung."
+      "body": "Impulslärm kann das Gehör schädigen, insbesondere in geringer Entfernung.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Umwelt und Sicherheit",
       "source": "umwelt",
       "title": "Verbrennungen",
-      "body": "Heiße Bestandteile können bei Fehlgebrauch oder Unfällen Verbrennungen verursachen."
+      "body": "Heiße Bestandteile können bei Fehlgebrauch oder Unfällen Verbrennungen verursachen.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Umwelt und Sicherheit",
       "source": "umwelt",
       "title": "Ressourcen",
-      "body": "Ein kurzlebiges Produkt erfordert Material und Herstellung; eine vollständige Ökobilanz ist gesondert nötig."
+      "body": "Ein kurzlebiges Produkt erfordert Material und Herstellung; eine vollständige Ökobilanz ist gesondert nötig.",
+      "evidenceType": "Ableitung / Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Umwelt und Sicherheit",
       "source": "umwelt",
       "title": "Schlaf",
-      "body": "Lauter Knall kann Schlaf unterbrechen; eine bundesweite Zahl Betroffener ist hier nicht belegt."
+      "body": "Lauter Knall kann Schlaf unterbrechen; eine bundesweite Zahl Betroffener ist hier nicht belegt.",
+      "evidenceType": "Ableitung / Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Augenverletzungen",
       "source": "auge",
       "title": "Augenschäden",
-      "body": "Die DOG dokumentiert feuerwerksbedingte Augenverletzungen."
+      "body": "Die DOG dokumentiert feuerwerksbedingte Augenverletzungen.",
+      "evidenceType": "Originalquelle erneut zu prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Augenverletzungen",
       "source": "auge",
       "title": "Unbeteiligte",
-      "body": "Auch Personen, die nicht selbst zünden, können Augenverletzungen erleiden."
+      "body": "Auch Personen, die nicht selbst zünden, können Augenverletzungen erleiden.",
+      "evidenceType": "Originalquelle erneut zu prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Augenverletzungen",
       "source": "auge",
       "title": "Kinder",
-      "body": "Augenverletzungen betreffen auch Minderjährige."
+      "body": "Augenverletzungen betreffen auch Minderjährige.",
+      "evidenceType": "Originalquelle erneut zu prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Augenverletzungen",
       "source": "auge",
       "title": "Dauerfolgen",
-      "body": "Schwere Augenverletzungen können das Sehvermögen dauerhaft beeinträchtigen."
+      "body": "Schwere Augenverletzungen können das Sehvermögen dauerhaft beeinträchtigen.",
+      "evidenceType": "Originalquelle erneut zu prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Augenverletzungen",
       "source": "auge",
       "title": "Notfallversorgung",
-      "body": "Augenverletzungen erfordern medizinische Versorgung; daraus folgt kein pauschaler Nachweis einer bundesweiten Überlastung."
+      "body": "Augenverletzungen erfordern medizinische Versorgung; daraus folgt kein pauschaler Nachweis einer bundesweiten Überlastung.",
+      "evidenceType": "Originalquelle erneut zu prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Augenverletzungen",
       "source": "auge",
       "title": "Freiwilligkeit",
-      "body": "Wer zusieht oder vorbeigeht, kann das Verletzungsrisiko nicht vollständig selbst kontrollieren."
+      "body": "Wer zusieht oder vorbeigeht, kann das Verletzungsrisiko nicht vollständig selbst kontrollieren.",
+      "evidenceType": "Originalquelle erneut zu prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Haustiere",
       "source": "hund",
       "title": "Angst bei Hunden",
-      "body": "In einer Befragungsstichprobe waren viele Hunde zumindest teilweise betroffen."
+      "body": "In einer Befragungsstichprobe waren viele Hunde zumindest teilweise betroffen.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Haustiere",
       "source": "hund",
       "title": "Frühe Entwicklung",
-      "body": "Angst kann bereits im ersten Lebensjahr entstehen."
+      "body": "Angst kann bereits im ersten Lebensjahr entstehen.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Haustiere",
       "source": "hund",
       "title": "Unterschiede",
-      "body": "Nicht alle Hunde reagieren gleich; ein entspannter Hund widerlegt die Belastung anderer nicht."
+      "body": "Nicht alle Hunde reagieren gleich; ein entspannter Hund widerlegt die Belastung anderer nicht.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Haustiere",
       "source": "hund",
       "title": "Prävention",
-      "body": "Training kann helfen, ersetzt aber keine Kontrolle der äußeren Lärmquelle."
+      "body": "Training kann helfen, ersetzt aber keine Kontrolle der äußeren Lärmquelle.",
+      "evidenceType": "Ableitung / Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Haustiere",
       "source": "hund",
       "title": "Wiederkehrende Angst",
-      "body": "Ein Jahreswechsel kann für bereits betroffene Tiere erneut eine Belastung darstellen."
+      "body": "Ein Jahreswechsel kann für bereits betroffene Tiere erneut eine Belastung darstellen.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Haustiere",
       "source": "hund",
       "title": "Verantwortung",
-      "body": "Halter müssen Schutzmaßnahmen organisieren, obwohl andere die Geräusche verursachen."
+      "body": "Halter müssen Schutzmaßnahmen organisieren, obwohl andere die Geräusche verursachen.",
+      "evidenceType": "Ableitung / Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Tierverhalten",
       "source": "video",
       "title": "Beobachtbare Angst",
-      "body": "Videoanalysen vergleichen das Verhalten bei Feuerwerk mit einer Kontrollnacht."
+      "body": "Videoanalysen vergleichen das Verhalten bei Feuerwerk mit einer Kontrollnacht.",
+      "evidenceType": "Originalquelle erneut zu prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Tierverhalten",
       "source": "video",
       "title": "Verstecken",
-      "body": "Rückzug kann eine Reaktion auf Angst sein; individuelle Signale unterscheiden sich."
+      "body": "Rückzug kann eine Reaktion auf Angst sein; individuelle Signale unterscheiden sich.",
+      "evidenceType": "Originalquelle erneut zu prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Tierverhalten",
       "source": "video",
       "title": "Unauffällige Angst",
-      "body": "Nicht jedes belastete Tier zeigt dieselben offensichtlichen Verhaltenssignale."
+      "body": "Nicht jedes belastete Tier zeigt dieselben offensichtlichen Verhaltenssignale.",
+      "evidenceType": "Originalquelle erneut zu prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Tierverhalten",
       "source": "video",
       "title": "Schutzraum",
-      "body": "Ein Rückzugsort kann helfen, aber Außengeräusche nicht immer vollständig abschirmen."
+      "body": "Ein Rückzugsort kann helfen, aber Außengeräusche nicht immer vollständig abschirmen.",
+      "evidenceType": "Originalquelle erneut zu prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Wildvögel",
       "source": "vogel",
       "title": "Fluchtreaktionen",
-      "body": "Radarmessungen zeigen großräumige Flugreaktionen während des Feuerwerks."
+      "body": "Radarmessungen zeigen großräumige Flugreaktionen während des Feuerwerks.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Wildvögel",
       "source": "vogel",
       "title": "Energiebedarf",
-      "body": "Ungeplante Flüge können zusätzliche Energie kosten."
+      "body": "Ungeplante Flüge können zusätzliche Energie kosten.",
+      "evidenceType": "Ableitung / Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Wildvögel",
       "source": "vogel",
       "title": "Winterruhe",
-      "body": "Störungen treffen Tiere in einer Jahreszeit mit besonderen energetischen Herausforderungen."
+      "body": "Störungen treffen Tiere in einer Jahreszeit mit besonderen energetischen Herausforderungen.",
+      "evidenceType": "Ableitung / Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Wildvögel",
       "source": "vogel",
       "title": "Räumliche Reichweite",
-      "body": "Störungen beschränken sich nicht auf den unmittelbaren Zündort."
+      "body": "In einer niederländischen Radarstudie blieb die nächtliche Flugaktivität noch in rund zehn Kilometern Entfernung erhöht. Die räumliche Reichweite ist nicht auf jede Region übertragbar.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Wildvögel",
       "source": "vogel",
       "title": "Artunterschiede",
-      "body": "Vogelgemeinschaften reagieren unterschiedlich; pauschale Aussagen über alle Arten sind unangebracht."
+      "body": "Vogelgemeinschaften reagieren unterschiedlich; pauschale Aussagen über alle Arten sind unangebracht.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Wildvögel",
       "source": "vogel",
       "title": "Schutzgebiete",
-      "body": "Abstand zu empfindlichen Lebensräumen ist als Schutzmaßnahme sinnvoll."
+      "body": "Abstand zu empfindlichen Lebensräumen ist als Schutzmaßnahme sinnvoll.",
+      "evidenceType": "Ableitung / Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Wildvögel",
       "source": "vogel",
       "title": "Kumulative Belastung",
-      "body": "Zusätzliche Störungen können zu anderen Belastungen hinzukommen; Populationsfolgen sind nicht automatisch bewiesen."
+      "body": "Zusätzliche Störungen können zu anderen Belastungen hinzukommen; Populationsfolgen sind nicht automatisch bewiesen.",
+      "evidenceType": "Ableitung / Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Städtische Wildtiere",
       "source": "stadt",
       "title": "Stadtvögel",
-      "body": "Auch in urbanen Gebieten wurden Flugreaktionen auf Feuerwerk untersucht."
+      "body": "Auch in urbanen Gebieten wurden Flugreaktionen auf Feuerwerk untersucht.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Städtische Wildtiere",
       "source": "stadt",
       "title": "Mehrere Anlässe",
-      "body": "Die britische Studie betrachtet mehrere Feuerwerksanlässe, nicht nur Silvester."
+      "body": "Die britische Studie betrachtet mehrere Feuerwerksanlässe, nicht nur Silvester.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Städtische Wildtiere",
       "source": "stadt",
       "title": "Licht und Lärm",
-      "body": "Die Studie untersucht Reaktionen auf Feuerwerk, ohne alle einzelnen Reize kausal zu trennen."
+      "body": "Die Studie untersucht Reaktionen auf Feuerwerk, ohne alle einzelnen Reize kausal zu trennen.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Zeitraum und Regeln",
       "source": "recht",
       "title": "Wochenlange Knallerei",
-      "body": "Persönlicher Erfahrungsbericht aus Berlin: Knallgeräusche können schon Wochen vorher auftreten. Eine repräsentative Häufigkeit ist nicht belegt."
+      "body": "Persönlicher Erfahrungsbericht aus Berlin: Knallgeräusche treten nach dieser Beobachtung schon Wochen vor Silvester auf. Häufigkeit und Bezugswege sind nicht repräsentativ erhoben. § 23 1. SprengV liefert den rechtlichen Kontext, nicht den Beleg für die Beobachtung.",
+      "evidenceType": "Erfahrungsbericht; Rechtsquelle nur Kontext",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Zeitraum und Regeln",
       "source": "recht",
       "title": "Unvorhersehbarkeit",
-      "body": "Vorzeitige Knallerei erschwert die Vorbereitung von Betroffenen; dies ist eine praktische Abwägung."
+      "body": "Vorzeitige Knallerei erschwert die Vorbereitung von Betroffenen; dies ist eine praktische Abwägung.",
+      "evidenceType": "Ableitung / Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Zeitraum und Regeln",
       "source": "recht",
       "title": "Zeitliche Grenzen",
-      "body": "F2 darf von Erwachsenen grundsätzlich am 31. Dezember und 1. Januar ohne besondere Erlaubnis abgebrannt werden; Ausnahmen und weitere Verbote gelten."
+      "body": "F2 darf von Erwachsenen grundsätzlich am 31. Dezember und 1. Januar ohne besondere Erlaubnis abgebrannt werden; Ausnahmen und weitere Verbote gelten.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Zeitraum und Regeln",
       "source": "recht",
       "title": "Sensible Orte",
-      "body": "Die Vorschrift untersagt das Abbrennen in unmittelbarer Nähe bestimmter Einrichtungen und besonders brandempfindlicher Gebäude."
+      "body": "Die Vorschrift untersagt das Abbrennen in unmittelbarer Nähe bestimmter Einrichtungen und besonders brandempfindlicher Gebäude.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Zeitraum und Regeln",
       "source": "recht",
       "title": "Durchsetzung",
-      "body": "Eine Regel wirkt nur soweit sie eingehalten und durchgesetzt wird; das ist ein politisches Argument."
+      "body": "Eine Regel wirkt nur soweit sie eingehalten und durchgesetzt wird; das ist ein politisches Argument.",
+      "evidenceType": "Gesellschaftliche oder rechtspolitische Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Zeitraum und Regeln",
       "source": "recht",
       "title": "Selbstbestimmung",
-      "body": "Zündende wählen den Moment, Betroffene häufig nicht; dies ist ein gesellschaftliches Argument."
+      "body": "Zündende wählen den Moment, Betroffene häufig nicht; dies ist ein gesellschaftliches Argument.",
+      "evidenceType": "Ableitung / Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Zeitraum und Regeln",
       "source": "recht",
       "title": "Verhältnismäßigkeit",
-      "body": "Zeitlich und räumlich begrenzte Maßnahmen sind gegen Freiheit und Schutzinteressen abzuwägen."
+      "body": "Zeitlich und räumlich begrenzte Maßnahmen sind gegen Freiheit und Schutzinteressen abzuwägen.",
+      "evidenceType": "Gesellschaftliche oder rechtspolitische Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Vertrieb und Alternativen",
       "source": "verkauf",
       "title": "Verkaufsfenster",
-      "body": "Die Abgabe von F2 an Verbraucher ist zeitlich begrenzt; gesetzliche Ausnahmen sind zu beachten."
+      "body": "Die Abgabe von F2 an Verbraucher ist zeitlich begrenzt; gesetzliche Ausnahmen sind zu beachten.",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Vertrieb und Alternativen",
       "source": "verkauf",
       "title": "Großhandel",
-      "body": "Ein METRO-Zugang allein belegt keine Berechtigung zum vorzeitigen privaten F2-Erwerb. Der konkrete Vertriebsanteil ist ungeklärt."
+      "body": "Ein METRO-Zugang allein belegt keine Berechtigung zum vorzeitigen privaten F2-Erwerb. Der konkrete Vertriebsanteil ist ungeklärt.",
+      "evidenceType": "Gesellschaftliche oder rechtspolitische Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Vertrieb und Alternativen",
       "source": "verkauf",
       "title": "Restbestände",
-      "body": "Verkaufsbeschränkungen allein verhindern nicht jede spätere Verwendung vorhandener Bestände; Mengen sind unbekannt."
+      "body": "Verkaufsbeschränkungen allein verhindern nicht jede spätere Verwendung vorhandener Bestände; Mengen sind unbekannt.",
+      "evidenceType": "Ableitung / Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Vertrieb und Alternativen",
       "source": "verkauf",
       "title": "Alternative Feierformen",
-      "body": "Ein gemeinsamer Jahreswechsel ist auch ohne private Pyrotechnik möglich; Alternativen haben eigene Kosten und Umweltwirkungen."
+      "body": "Ein gemeinsamer Jahreswechsel ist auch ohne private Pyrotechnik möglich; Alternativen haben eigene Kosten und Umweltwirkungen.",
+      "evidenceType": "Ableitung / Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "category": "Vertrieb und Alternativen",
       "source": "verkauf",
       "title": "Kontrollierbarkeit",
-      "body": "Organisierte Veranstaltungen können zeitlich und räumlich planbarer sein; sie sind nicht automatisch ungefährlich."
+      "body": "Organisierte Veranstaltungen können zeitlich und räumlich planbarer sein; sie sind nicht automatisch ungefährlich.",
+      "evidenceType": "Ableitung / Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     }
   ],
   "counters": [
     {
       "title": "Nur einmal im Jahr",
       "body": "Die Silvesternacht ist nicht überall die gesamte Belastungsdauer. Der Berliner Erfahrungsbericht beschreibt Wochen vorher; die Häufigkeit ist nicht bundesweit erhoben.",
-      "source": "recht"
+      "source": "recht",
+      "evidenceType": "Erfahrungsbericht; Rechtsquelle nur Kontext",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Tradition",
       "body": "Tradition ist ein legitimes Interesse, aber kein automatischer Vorrang vor Gesundheit und Schutz Dritter.",
-      "source": "recht"
+      "source": "recht",
+      "evidenceType": "Gesellschaftliche oder rechtspolitische Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Autos sind schlimmer",
       "body": "Andere Emissionen machen vermeidbare lokale Spitzen nicht bedeutungslos. Jahresmengen und Stundenwerte getrennt betrachten.",
-      "source": "uba"
+      "source": "uba",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Mein Hund hat keine Angst",
       "body": "Die Reaktionen sind individuell. Eine Befragungsstudie zeigt, dass andere Hunde betroffen sind.",
-      "source": "hund"
+      "source": "hund",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Nur illegale Böller sind gefährlich",
       "body": "Illegale Produkte können Risiken erhöhen; auch zugelassene Produkte sind nicht risikofrei. Die DOG-Zahl trennt nicht automatisch nach Legalität.",
-      "source": "auge"
+      "source": "auge",
+      "evidenceType": "Originalquelle erneut zu prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Ein Verbot bringt nichts",
       "body": "Die Wirkung hängt von Umfang, Kontrolle und Ausweichverhalten ab; eine vollständige Wirkung ist nicht garantiert.",
-      "source": "recht"
+      "source": "recht",
+      "evidenceType": "Gesellschaftliche oder rechtspolitische Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Freiheit",
       "body": "Freizeitfreiheit ist wichtig, ebenso die Interessen unbeteiligter Menschen. Maßnahmen müssen verhältnismäßig sein.",
-      "source": "recht"
+      "source": "recht",
+      "evidenceType": "Gesellschaftliche oder rechtspolitische Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Arbeitsplätze",
       "body": "Wirtschaftliche Folgen sind ernst zu nehmen; Beschäftigtenzahlen und Alternativen müssen gesondert untersucht werden.",
-      "source": "verkauf"
+      "source": "verkauf",
+      "evidenceType": "Gesellschaftliche oder rechtspolitische Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Feuerwerk ist schön",
       "body": "Der ästhetische Nutzen ist real, die Frage ist, welche Belastungen dafür vertretbar sind.",
-      "source": "umwelt"
+      "source": "umwelt",
+      "evidenceType": "Gesellschaftliche oder rechtspolitische Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Professionelle Shows verschmutzen auch",
       "body": "Richtig. Sie sind nicht emissionsfrei; ihre Planbarkeit kann dennoch ein Vorteil sein.",
-      "source": "umwelt"
+      "source": "umwelt",
+      "evidenceType": "Ableitung / Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Tiere gewöhnen sich daran",
       "body": "Gewöhnung ist nicht garantiert. Angstentwicklung und Prävention sind individuell.",
-      "source": "hund"
+      "source": "hund",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Einfach Ohrstöpsel tragen",
       "body": "Gehörschutz kann helfen, schützt aber nicht vor allen Belastungen oder Augenverletzungen.",
-      "source": "umwelt"
+      "source": "umwelt",
+      "evidenceType": "Ableitung / Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Einfach wegfahren",
       "body": "Das verlagert Aufwand auf Betroffene und ist nicht für alle praktikabel.",
-      "source": "recht"
+      "source": "recht",
+      "evidenceType": "Gesellschaftliche oder rechtspolitische Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Regen wäscht alles weg",
       "body": "Wetter beeinflusst die Konzentration, beseitigt aber nicht die Tatsache der Emission.",
-      "source": "uba"
+      "source": "uba",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Feinstaub ist nur kurz da",
       "body": "Kurzzeitspitzen und Jahresbelastung sind verschiedene Maßstäbe; akute Risiken nicht übertreiben.",
-      "source": "uba"
+      "source": "uba",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Vögel fliegen doch immer",
       "body": "Radarstudien zeigen eine außergewöhnliche Reaktion auf Feuerwerk gegenüber Vergleichszeiten.",
-      "source": "vogel"
+      "source": "vogel",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Es sterben nicht alle Vögel",
       "body": "Das behaupten die Studien nicht. Flucht und Energieaufwand sind auch ohne nachgewiesenen Tod relevant.",
-      "source": "vogel"
+      "source": "vogel",
+      "evidenceType": "Ableitung / Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Stadtvögel kennen Lärm",
       "body": "Auch in Birmingham wurden Reaktionen auf Feuerwerk gemessen.",
-      "source": "stadt"
+      "source": "stadt",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Alle räumen auf",
       "body": "Verantwortungsvolles Aufräumen reduziert Müll, nicht aber Emissionen oder Unfallrisiken.",
-      "source": "umwelt"
+      "source": "umwelt",
+      "evidenceType": "Ableitung / Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Nur Betrunkene sind schuld",
       "body": "Das lässt sich aus der Augenverletzungserhebung nicht ableiten; Risiken bleiben auch bei Vorsicht.",
-      "source": "auge"
+      "source": "auge",
+      "evidenceType": "Originalquelle erneut zu prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Schutzbrillen lösen das Problem",
       "body": "Sie können das individuelle Risiko mindern, erreichen aber nicht automatisch alle Passanten.",
-      "source": "auge"
+      "source": "auge",
+      "evidenceType": "Originalquelle erneut zu prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Kinder haben Spaß",
       "body": "Freude zählt, zugleich müssen Minderjährige geschützt werden.",
-      "source": "auge"
+      "source": "auge",
+      "evidenceType": "Originalquelle erneut zu prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Es gibt schon Regeln",
       "body": "Richtig. Ob deren Durchsetzung genügt, ist eine eigenständige Frage.",
-      "source": "recht"
+      "source": "recht",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "METRO ist schuld",
       "body": "Der konkrete Anteil des Großhandels ist nicht belegt. Die gesetzlichen Abgaberegeln gelten auch dort.",
-      "source": "verkauf"
+      "source": "verkauf",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Nur ein paar Tage Verkauf",
       "body": "Verkaufs- und Abbrennzeit sind unterschiedliche Regelungen; aus dem Verkaufsfenster folgt keine tatsächliche Lärmdauer.",
-      "source": "verkauf"
+      "source": "verkauf",
+      "evidenceType": "Sachbehauptung; Quellenbezug prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Dann auch Konzerte verbieten",
       "body": "Unterschiedliche Risiken, Dauer, Orte und Schutzmaßnahmen rechtfertigen unterschiedliche Abwägungen.",
-      "source": "recht"
+      "source": "recht",
+      "evidenceType": "Gesellschaftliche oder rechtspolitische Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Drohnen sind auch problematisch",
       "body": "Ja, Alternativen benötigen eigene Sicherheits- und Umweltprüfungen.",
-      "source": "umwelt"
+      "source": "umwelt",
+      "evidenceType": "Ableitung / Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Feuerwerk gehört zur Kultur",
       "body": "Kulturelle Bedeutung und Wandel schließen sich nicht aus; Alternativen können Traditionen fortführen.",
-      "source": "recht"
+      "source": "recht",
+      "evidenceType": "Gesellschaftliche oder rechtspolitische Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Die Mehrheit will es",
       "body": "Das muss mit konkreten repräsentativen Umfragen belegt werden. Mehrheitswünsche ersetzen keine Abwägung.",
-      "source": "recht"
+      "source": "recht",
+      "evidenceType": "Gesellschaftliche oder rechtspolitische Abwägung",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     },
     {
       "title": "Man kann Unfälle nie ganz verhindern",
       "body": "Richtig. Ziel ist Risikominderung, nicht das Versprechen völliger Sicherheit.",
-      "source": "auge"
+      "source": "auge",
+      "evidenceType": "Originalquelle erneut zu prüfen",
+      "reviewStatus": "redaktionelle Vorprüfung; keine abschließende Freigabe"
     }
   ],
   "statistics": [
     {
       "title": "PM10 pro Jahr",
       "value": "rund 2.050 Tonnen",
-      "scope": "Deutschland; UBA-Schätzung, kein Messwert für 2026",
+      "scope": "UBA-Schätzung auf Grundlage der Jahre vor den Corona-Einschränkungen; keine Messung für 2026; umfasst Feuerwerk insgesamt.",
       "source": "uba"
     },
     {
