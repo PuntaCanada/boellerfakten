@@ -1,5 +1,21 @@
 {
-  "checkedAt": null,
-  "statuses": [],
+  "checkedAt": "2026-11-30T19:12:14.077Z",
+  "statuses": [
+    {
+      "source": "UBA",
+      "status": "ok",
+      "matches": 0
+    },
+    {
+      "source": "BAM",
+      "status": "unverified",
+      "error": "fetch failed"
+    },
+    {
+      "source": "DOG",
+      "status": "ok",
+      "matches": 0
+    }
+  ],
   "items": []
 }
