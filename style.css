@@ -2,3 +2,5 @@
 @media(max-width:600px){header,main,footer{padding:12px}.hero{padding:18px;border-radius:16px}.hero h1{font-size:clamp(30px,8vw,42px)}.hero p{margin:8px 0}.hero nav{gap:8px 14px;font-size:15px}.notice{padding:12px;margin:12px 0;font-size:15px}article{padding:14px}header{gap:8px}header button{font-size:14px}}
 
 .content-share{display:flex;flex-wrap:wrap;gap:.5rem;margin-block:1rem;align-items:center}.content-share a,.content-share button{font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:.5rem;padding:.55rem .7rem;text-decoration:none;cursor:pointer}.content-share :focus-visible{outline:3px solid currentColor;outline-offset:2px}.content-share span{overflow-wrap:anywhere;max-width:100%}
+
+.back-to-top{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:20;width:48px;height:48px;padding:0;border:2px solid var(--card);border-radius:50%;background:var(--ink);color:var(--bg);font:700 26px/1 system-ui;box-shadow:0 3px 12px #0004}.back-to-top[hidden]{display:none}.back-to-top:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
