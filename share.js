@@ -27,3 +27,5 @@ function controls(host,title,url,description,source){
 window.contentShare=controls;
 document.addEventListener('DOMContentLoaded',()=>{const a=document.querySelector('article[data-share]');if(a)controls(a,a.querySelector('h1').textContent,document.querySelector('link[rel=canonical]').href,a.querySelector('h1 + p')?.textContent||'','')});
 })();
+
+(()=>{const b=document.createElement('button');b.type='button';b.className='back-to-top';b.hidden=true;b.textContent='↑';b.title='Nach oben';b.setAttribute('aria-label',b.title);document.body.append(b);const update=()=>{b.hidden=scrollY<400};addEventListener('scroll',update,{passive:true});addEventListener('pageshow',update);update();b.onclick=()=>{const h=document.querySelector('h1')||document.body;if(!h.hasAttribute('tabindex'))h.setAttribute('tabindex','-1');h.focus({preventScroll:true});scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}})();
