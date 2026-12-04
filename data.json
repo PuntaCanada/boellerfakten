@@ -4,6 +4,10 @@
       "Umweltbundesamt – Feinstaub",
       "https://www.umweltbundesamt.de/themen/luft/luftschadstoffe/feinstaub/feinstaub-durch-silvesterfeuerwerk"
     ],
+    "uba-feuerwerk-2026": [
+      "Umweltbundesamt – Silvesterfeuerwerk, Dezember 2026, S. 7",
+      "https://www.umweltbundesamt.de/system/files/medien/479/publikationen/2026-11/UBA_Silvesterfeuerwerk_2026.pdf#page=7"
+    ],
     "umwelt": [
       "Umweltbundesamt – Mensch und Umwelt",
       "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/silvester-ohne-viel-schall-rauch-ins-neue-jahr"
@@ -768,9 +772,9 @@
   "statistics": [
     {
       "title": "PM10 pro Jahr",
-      "value": "rund 2.050 Tonnen",
-      "scope": "UBA-Schätzung auf Grundlage der Jahre vor den Corona-Einschränkungen; keine Messung für 2026; umfasst Feuerwerk insgesamt.",
-      "source": "uba"
+      "value": "rund 2.170 Tonnen",
+      "scope": "UBA-Schätzung für Feuerwerk insgesamt in Deutschland, im Durchschnitt der zehn Jahre vor den Corona-Beschränkungen. Rund 75 Prozent entfallen auf die Silvesternacht.",
+      "source": "uba-feuerwerk-2026"
     },
     {
       "title": "Augenverletzte",
