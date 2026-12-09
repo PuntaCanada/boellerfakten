@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T18:24:51.039Z",
+  "checkedAt": "2026-12-09T20:57:10.031Z",
   "statuses": [
     {
       "source": "UBA",
@@ -9,13 +9,26 @@
     {
       "source": "BAM",
       "status": "ok",
-      "matches": 0
+      "matches": 1
     },
     {
       "source": "DOG",
       "status": "ok",
-      "matches": 0
+      "matches": 1
     }
   ],
-  "items": []
+  "items": [
+    {
+      "title": "Zehn-Jahres-Statistik zu Augenverletzungen an Silvester",
+      "url": "https://dog.org/pressemeldungen/zehn-jahres-statistik-zu-augenverletzungen-an-silvester",
+      "source": "DOG",
+      "published": "2026-12-09T10:39:58.000Z"
+    },
+    {
+      "title": "BAM gibt Tipps für Kauf und sicheren Umgang mit Silvesterfeuerwerk",
+      "url": "https://bam.de/aktuelles/presse-news/news/bam-gibt-tipps-fuer-kauf-und-sicheren-umgang-mit-silvesterfeuerwerk",
+      "source": "BAM",
+      "published": "2026-12-08T00:00:00.000Z"
+    }
+  ]
 }
