@@ -55,6 +55,10 @@
     "abfall": [
       "UBA – Entsorgung",
       "https://www.umweltbundesamt.de/service/uba-fragen/wie-entsorge-ich-feuerwerksreste-abgebrannte"
+    ],
+    "auge-2026": [
+      "DOG – Zehn-Jahres-Statistik, Dezember 2026",
+      "https://dog.org/pressemeldungen/zehn-jahres-statistik-zu-augenverletzungen-an-silvester"
     ]
   },
   "arguments": [
@@ -787,6 +791,12 @@
       "value": "52 %",
       "scope": "Befragungsstichprobe 2019, n=1.225; nicht repräsentativ für alle Hunde",
       "source": "hund"
+    },
+    {
+      "title": "Augenverletzte 2025/26",
+      "value": "775",
+      "scope": "Letzter Jahreswechsel 2025/26; erfasste feuerwerksbedingte Augenverletzungen aus Rückmeldungen der Augenkliniken. Keine vollständige nationale Erhebung.",
+      "source": "auge-2026"
     }
   ]
 }
