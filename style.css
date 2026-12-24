@@ -27,7 +27,7 @@ header>a{font-size:clamp(20px,3vw,27px);text-decoration:none;letter-spacing:-.04
 .season-heading p:not(.kicker){margin:6px 0;color:var(--muted)}
 .primary-link{display:inline-flex;align-items:center;min-height:44px;background:var(--accent);color:var(--card);border-radius:10px;padding:9px 14px;font-weight:720;text-decoration:none}
 .city-links{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 0}
-.city-links a{border:1px solid var(--line);border-radius:8px;text-decoration:none;background:var(--bg);padding:7px 10px;font-size:15px;font-weight:650;min-height:40px;display:inline-flex;align-items:center;gap:6px}
+.city-links a{min-width:0;max-width:100%;border:1px solid var(--line);border-radius:8px;text-decoration:none;background:var(--bg);padding:7px 10px;font-size:15px;font-weight:650;min-height:40px;display:inline-flex;align-items:center;gap:6px}
 .city-links a:hover,.city-links a:focus-visible{border-color:var(--accent);text-decoration:underline}
 .season-note,.section-intro,#news-status{font-size:14px;color:var(--muted);margin:8px 0 12px}
 h2{font-size:clamp(24px,3vw,30px);line-height:1.2;margin:30px 0 12px}
@@ -42,9 +42,9 @@ h2{font-size:clamp(24px,3vw,30px);line-height:1.2;margin:30px 0 12px}
 select{font:inherit;color:var(--ink);background:var(--card);padding:10px;border:1px solid var(--line);border-radius:10px;width:100%;margin-top:8px}
 select:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 #status{margin:10px 0 0;font-size:14px;color:var(--muted)}.empty-state{padding:12px;background:var(--card);border-radius:8px;color:var(--muted)}
-.rules-detail h1{font-size:clamp(30px,5vw,49px);line-height:1.1;letter-spacing:-.035em}
+.rules-detail h1{overflow-wrap:anywhere;font-size:clamp(30px,5vw,49px);line-height:1.1;letter-spacing:-.035em}
 .rule-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px;margin:22px 0}
-.rule-card{border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:16px;scroll-margin-top:16px}
+.rule-card{min-width:0;overflow-wrap:anywhere;border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:16px;scroll-margin-top:16px}
 .rule-card h2{font-size:21px;margin:0 0 10px}.rule-card p{margin:0}
-@media(max-width:600px){.hero{padding:20px}.hero .hero-position-statement{font-size:18px}.hero .hero-position-demand{font-size:25px}.hero h1{font-size:35px}.hero nav{gap:8px 13px}.season-heading{align-items:flex-start}.city-links{gap:6px}.city-links a{font-size:14px;min-height:40px}.filter-fields{grid-template-columns:1fr}.filter-fields button{justify-self:start}.stats-grid{grid-template-columns:1fr}.rule-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.hero{padding:20px}.hero .hero-position-statement{font-size:18px}.hero .hero-position-demand{font-size:25px}.hero h1{font-size:35px}.hero nav{gap:8px 13px}.season-heading{align-items:flex-start}.city-links{gap:6px}.city-links a{font-size:14px;min-height:40px}.filter-fields{grid-template-columns:1fr}.filter-fields button{justify-self:start}.stats-grid{grid-template-columns:1fr}.rule-grid{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

@@ -3,9 +3,9 @@ import crypto from 'node:crypto';
 const d=JSON.parse(fs.readFileSync('data.json','utf8'));
 const targets=Object.entries(d.sources).map(([id,s])=>({id,url:s[1],type:'source'}));
 targets.push(...[
-['uba-news','https://www.umweltbundesamt.de/presse/pressemitteilungen'],
+['uba-news','https://www.umweltbundesamt.de/presse'],
 ['dog-news','https://dog.org/pressemeldungen'],
-['bam-news','https://www.bam.de/Navigation/DE/Aktuelles/Pressemitteilungen/pressemitteilungen.html'],
+['bam-news','https://bam.de/aktuelles/presse-news'],
 ['berlin-police','https://www.berlin.de/polizei/polizeimeldungen/'],
 ['berlin-fire','https://www.berliner-feuerwehr.de/aktuelles/'],
 ].map(([id,url])=>({id,url,type:'news-candidate'})));
@@ -19,5 +19,5 @@ for(const {id,url,type} of targets){
 }
 fs.writeFileSync('monitor-state.json',JSON.stringify(state,null,2)+'\n');
 fs.writeFileSync('monitor-report.json',JSON.stringify({checkedAt:new Date().toISOString(),note:'Page-level change detection only; no automatic factual claims or news publication. Candidate endpoints require validation.',report},null,2)+'\n');
-for(const r of report)console.log(r.status,r.id,r.url);
+for(const r of report)console.log(r.status,r.id,r.url,r.error||'');
 if(report.some(r=>['unverified','changed-review-required'].includes(r.status)))process.exitCode=1;

@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs'; import os from 'node:os';import path from 'node:path';import {pathToFileURL} from 'node:url';import crypto from 'node:crypto';
+const dir=process.cwd(), tmp=fs.mkdtempSync(path.join(os.tmpdir(),'monitor-test-'));fs.copyFileSync('data.json',path.join(tmp,'data.json'));process.chdir(tmp);
+const urlSeen=[]; const digest=s=>crypto.createHash('sha256').update(s).digest('hex');
+fs.writeFileSync('monitor-state.json',JSON.stringify({uba:digest('same'),umwelt:digest('before')}));
+globalThis.fetch=async u=>{urlSeen.push(u);if(u.includes('nature.com'))return new Response('blocked',{status:503});return new Response('same',{status:200})};
+await import(pathToFileURL(path.join(dir,'monitor.mjs')));
+const data=JSON.parse(fs.readFileSync('monitor-report.json'));assert.equal(data.report.length,Object.keys(JSON.parse(fs.readFileSync('data.json')).sources).length+5);
+assert.equal(data.report.find(x=>x.id==='uba').status,'unchanged');assert.equal(data.report.find(x=>x.id==='umwelt').status,'changed-review-required');assert.equal(data.report.find(x=>x.id==='video').error,'HTTP 503');assert.equal(process.exitCode,1);
+assert(urlSeen.includes('https://www.umweltbundesamt.de/presse'));assert(urlSeen.includes('https://bam.de/aktuelles/presse-news'));assert(!urlSeen.includes('https://www.umweltbundesamt.de/presse/pressemitteilungen'));assert(!urlSeen.some(u=>u.includes('/Navigation/DE/')));
+process.exitCode=0;process.chdir(dir);fs.rmSync(tmp,{recursive:true});console.log('Monitor fixture: all configured targets, endpoints, unchanged/changed/unverified and failure exit verified');
